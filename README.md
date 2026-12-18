@@ -2,8 +2,7 @@
 
 **YBS316 Object-Oriented Programming · Term Project (Agentic Imaginary Company)**
 Student: **Ecenur Rabia İşbaralı** · Student No: **20210305058** · Section: **2**
-GitHub: **https://github.com/ecenur-rabia-isbarali/YBS316-Dear-Future-Co** · Video: _(link added after recording)_
-
+GitHub: **https://github.com/ecenur-rabia-isbarali/YBS316-Dear-Future-Co** · Video: submitted separately (see the PRU Online submission / e-mail)
 > *"Your words, on time, whatever happens."*
 
 Dear Future Co. is an imaginary Istanbul company that keeps letters, voice recordings and
