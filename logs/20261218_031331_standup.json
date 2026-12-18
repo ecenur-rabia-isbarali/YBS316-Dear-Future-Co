@@ -1,0 +1,61 @@
+{
+  "messages": [
+    {
+      "seq": 1,
+      "time": "03:13:32",
+      "sender": "Selin Arda",
+      "receiver": "ALL",
+      "kind": "standup",
+      "content": "[gemini:gemini-3.5-flash-lite]\nI am Selin Arda, CEO of Dear Future Co., and I orchestrate our executive team to ensure your legacy is safely delivered on time, no matter what happens."
+    },
+    {
+      "seq": 2,
+      "time": "03:13:32",
+      "sender": "Mira",
+      "receiver": "ALL",
+      "kind": "standup",
+      "content": "[groq:openai/gpt-oss-120b]\nI’m Mira, the Customer Success Manager at Dear Future Co., guiding customers from first contact through onboarding to ensure their letters arrive perfectly on time."
+    },
+    {
+      "seq": 3,
+      "time": "03:13:33",
+      "sender": "Orhan",
+      "receiver": "ALL",
+      "kind": "standup",
+      "content": "[groq:openai/gpt-oss-120b]\nI am Orhan, Warehouse & Delivery Manager and Head Archivist, overseeing storage, scheduling, and physical delivery of all future‑bound letters and items."
+    },
+    {
+      "seq": 4,
+      "time": "03:13:34",
+      "sender": "Deniz",
+      "receiver": "ALL",
+      "kind": "standup",
+      "content": "[groq:openai/gpt-oss-120b]\nI’m Deniz, the Database Administrator and Digital Vault Engineer, responsible for preserving, encrypting, and ensuring long‑term accessibility of all stored media."
+    },
+    {
+      "seq": 5,
+      "time": "03:13:34",
+      "sender": "Lale",
+      "receiver": "ALL",
+      "kind": "standup",
+      "content": "[gemini:gemini-3.5-flash-lite]\nI am Lale, Compliance and Legal Counsel, responsible for ensuring our future-delivery operations strictly adhere to data protection, consent, and long-term legal standards."
+    },
+    {
+      "seq": 6,
+      "time": "03:13:35",
+      "sender": "Kerem",
+      "receiver": "ALL",
+      "kind": "standup",
+      "content": "[gemini:gemini-3.5-flash-lite]\nI am Kerem, Chief Financial Officer, responsible for managing our pricing, financial encapsulation, and securing our long-term escrow reserves."
+    },
+    {
+      "seq": 7,
+      "time": "03:13:36",
+      "sender": "Nova",
+      "receiver": "ALL",
+      "kind": "standup",
+      "content": "[groq:openai/gpt-oss-120b]\nI’m Nova, the Content Strategist and Brand Storyteller, crafting warm package names, welcome cards, and social snippets for Dear Future’s timeless messages."
+    }
+  ],
+  "result": null
+}

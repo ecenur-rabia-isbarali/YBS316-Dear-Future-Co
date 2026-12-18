@@ -1,0 +1,18 @@
+{
+  "title": "A primary-school class writes letters to their future selves, to be opened at their university graduation",
+  "order_id": "DF-2026-0422",
+  "received": "2026-12-18",
+  "customer": {"name": "Ayse Demir (class teacher)", "age": 41, "city": "Istanbul"},
+  "recipient": {"name": "Class 4-B, Moda Primary School (32 students)", "relationship": "students' future selves", "minor": true},
+  "package": {
+    "letters": 32,
+    "schedule": "single_date",
+    "delivery_date": "2036-06-20",
+    "delivery_mode": "ceremony"
+  },
+  "media": [
+    {"type": "drawing", "count": 32}
+  ],
+  "emotional_need": "to show children that their dreams are taken seriously",
+  "message": "My class of 32 ten-year-olds wrote letters to themselves and each drew a picture of their dream job. We want them opened together in June 2036, the summer most of them will finish university. Can you organise a reunion ceremony and find the students if their addresses change?"
+}

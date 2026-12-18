@@ -1,0 +1,50 @@
+==============================================================================
+  DEAR FUTURE CO. - we deliver today's words to tomorrow's people
+  Ecenur Rabia ISBARALI - 20210305058 - YBS316 Section 2
+==============================================================================
+STAFF (agent -> model):
+  - Selin Arda | Chief Executive Officer | #01 CEO - Facade & Orchestrator -> gemini:gemini-3.5-flash-lite
+  - Mira | Customer Success Manager (Letter Concierge) | #37 Customer Success Manager -> groq:openai/gpt-oss-120b
+  - Orhan | Warehouse & Delivery Manager (Head Archivist) | #43 Warehouse Manager (+ #42 Logistics) -> groq:openai/gpt-oss-120b
+  - Deniz | Database Administrator (Digital Vault) | #17 Database Administrator - Repository -> groq:openai/gpt-oss-120b
+  - Lale | Compliance & Legal Counsel | #29 Compliance Specialist (+ #28 Legal Counsel) -> gemini:gemini-3.5-flash-lite
+  - Kerem | Chief Financial Officer | #03 CFO - Budget Guard -> gemini:gemini-3.5-flash-lite
+  - Nova | Content Strategist (Brand Storyteller) | #34 Content Strategist / Copywriter -> groq:openai/gpt-oss-120b
+Live models: 7/7
+
+[03:13:32] #01 STANDUP    Selin Arda -> ALL
+------------------------------------------------------------------------------
+[gemini:gemini-3.5-flash-lite]
+I am Selin Arda, CEO of Dear Future Co., and I orchestrate our executive team to ensure your legacy is safely delivered on time, no matter what happens.
+
+[03:13:32] #02 STANDUP    Mira -> ALL
+------------------------------------------------------------------------------
+[groq:openai/gpt-oss-120b]
+I’m Mira, the Customer Success Manager at Dear Future Co., guiding customers from first contact through onboarding to ensure their letters arrive perfectly on time.
+
+[03:13:33] #03 STANDUP    Orhan -> ALL
+------------------------------------------------------------------------------
+[groq:openai/gpt-oss-120b]
+I am Orhan, Warehouse & Delivery Manager and Head Archivist, overseeing storage, scheduling, and physical delivery of all future‑bound letters and items.
+
+[03:13:34] #04 STANDUP    Deniz -> ALL
+------------------------------------------------------------------------------
+[groq:openai/gpt-oss-120b]
+I’m Deniz, the Database Administrator and Digital Vault Engineer, responsible for preserving, encrypting, and ensuring long‑term accessibility of all stored media.
+
+[03:13:34] #05 STANDUP    Lale -> ALL
+------------------------------------------------------------------------------
+[gemini:gemini-3.5-flash-lite]
+I am Lale, Compliance and Legal Counsel, responsible for ensuring our future-delivery operations strictly adhere to data protection, consent, and long-term legal standards.
+
+[03:13:35] #06 STANDUP    Kerem -> ALL
+------------------------------------------------------------------------------
+[gemini:gemini-3.5-flash-lite]
+I am Kerem, Chief Financial Officer, responsible for managing our pricing, financial encapsulation, and securing our long-term escrow reserves.
+
+[03:13:36] #07 STANDUP    Nova -> ALL
+------------------------------------------------------------------------------
+[groq:openai/gpt-oss-120b]
+I’m Nova, the Content Strategist and Brand Storyteller, crafting warm package names, welcome cards, and social snippets for Dear Future’s timeless messages.
+
+Live answers: 7/7

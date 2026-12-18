@@ -1,0 +1,354 @@
+{
+  "messages": [
+    {
+      "seq": 1,
+      "time": "03:14:49",
+      "sender": "Customer",
+      "receiver": "Mira",
+      "kind": "order",
+      "content": "My granddaughter Defne was born last week. I am 78 and my doctor says my heart is tired. I want to write her one letter for every birthday until she is 18. The last one should be handed to her by a real person, together with a recording of me singing the lullaby I sang to her father, and three old photos. Please make sure she gets them, even if I am no longer here."
+    },
+    {
+      "seq": 2,
+      "time": "03:14:51",
+      "sender": "Mira",
+      "receiver": "Selin Arda",
+      "kind": "report",
+      "content": "[groq:openai/gpt-oss-120b]\nCUSTOMER BRIEF  \n- **Who:** Nermin Aksoy, 78, residing in Izmir.  \n- **For:** Defne Aksoy, newborn granddaughter (born 2026‑12‑10), will receive letters through age 18.  \n- **What:** 18 handwritten letters; one mailed on each birthday starting at age 1. Letter 18 includes a 12‑minute voice recording and three photos, to be hand‑delivered by a person. Total media items: 1 voice recording, 3 photos.  \n- **Emotional need:** Nermin wants to stay present in Defne’s life after she is gone, preserving her voice and memories for each milestone.  \n- **Open questions:**  \n  1. Exact address and any constraints for the final hand‑delivery (location, date, authorized recipient).  \n  2. Preferred format and upload method for the voice recording and photos, and any consent requirements.  \n  3. Any legal or medical documentation needed to authorize continued deliveries if Nermin passes before completion."
+    },
+    {
+      "seq": 3,
+      "time": "03:14:52",
+      "sender": "Selin Arda",
+      "receiver": "ALL",
+      "kind": "plan",
+      "content": "{\n  \"priority\": \"high\",\n  \"rationale\": \"This multi-decade generational order involves physical deliveries, digital media storage, complex minor logistics, and mandatory legal and financial reviews.\",\n  \"steps\": [\n    {\n      \"agent\": \"archivist\",\n      \"instruction\": \"Verify the logistics and physical scheduling for 18 annual letters and the final hand-delivery in Izmir.\"\n    },\n    {\n      \"agent\": \"vault\",\n      \"instruction\": \"Prepare secure storage specifications for the 12-minute voice recording and 3 photos attached to the final delivery.\"\n    },\n    {\n      \"agent\": \"counsel\",\n      \"instruction\": \"Review the multi-year delivery terms, minor recipient status, and posthumous execution conditions.\"\n    },\n    {\n      \"agent\": \"cfo\",\n      \"instruction\": \"Calculate and verify the total cost for 18 annual scheduled letters, physical postage, and final hand-delivery.\"\n    },\n    {\n      \"agent\": \"storyteller\",\n      \"instruction\": \"Craft a warm, sensitive onboarding guide for Nermin to help her write these 18 milestone letters.\"\n    }\n  ]\n}"
+    },
+    {
+      "seq": 4,
+      "time": "03:14:52",
+      "sender": "Selin Arda",
+      "receiver": "Orhan",
+      "kind": "assignment",
+      "content": "Verify the logistics and physical scheduling for 18 annual letters and the final hand-delivery in Izmir."
+    },
+    {
+      "seq": 5,
+      "time": "03:14:53",
+      "sender": "Orhan",
+      "receiver": "Selin Arda",
+      "kind": "report",
+      "content": "[groq:openai/gpt-oss-120b]\n**DELIVERY & STORAGE PLAN**\n\n- **Deliveries:** 18 letters total. First delivery = 2027‑12‑10 (Defne age 1). Last delivery = 2044‑12‑10 (age 18). 17 letters via post; #18 hand‑delivered in Izmir with voice recording (12 min) and 3 photos.  \n- **Storage:** All letters, recording, and photos sealed in archival‑grade, acid‑free envelopes; stored at primary vault – Istanbul Tuzla (climate‑controlled 18‑22 °C, 40‑50 % RH). Duplicate set kept in Ankara backup vault under identical conditions.  \n- **Address & Contact Checks:** Verify current residential address of Defne (Izmir) and a secondary contact (parent/guardian). Obtain written consent authorizing the hand‑delivery agent to hand over the final package to Defne or her legal guardian on 2044‑12‑10. Confirm any security restrictions for the hand‑delivery location.  \n- **Operational Risks & Mitigations:**  \n  1. **Address change / non‑existence:** Quarterly address verification; if undeliverable, trigger backup vault release and notify the designated secondary contact.  \n  2. **Vault incident (fire, flood):** Dual‑vault storage ensures redundancy; monthly integrity audit and off‑site digital inventory log.  \n\nAll dates and counts follow VERIFIED FACTS; no alterations made."
+    },
+    {
+      "seq": 6,
+      "time": "03:14:53",
+      "sender": "Selin Arda",
+      "receiver": "Deniz",
+      "kind": "assignment",
+      "content": "Prepare secure storage specifications for the 12-minute voice recording and 3 photos attached to the final delivery."
+    },
+    {
+      "seq": 7,
+      "time": "03:14:55",
+      "sender": "Deniz",
+      "receiver": "Selin Arda",
+      "kind": "report",
+      "content": "[groq:openai/gpt-oss-120b]\n**DIGITAL PRESERVATION PLAN**\n\n- **Voice recording (12 min)** – Preserve as loss‑less FLAC master (future‑proof audio) plus an MP3 copy for everyday playback and a printed transcript for readability.  \n- **Photo #1‑#3** – Preserve each as 600 dpi TIFF master (archival image) plus a JPEG copy for quick viewing on any device.  \n\n**Copies & Security** – Three copies: 1) primary vault (Istanbul), 2) secondary vault (Ankara), 3) encrypted cloud (AES‑256).  \n\n**Integrity** – SHA‑256 checksum generated at ingest and verified annually; any mismatch triggers immediate restoration from another copy.  \n\n**Format migrations** – Planned at years 6, 12, 18 (three migrations) to current loss‑less/audio‑image standards, keeping both master and access copies updated.  \n\n**Recipient access (2044‑12‑10)** – Hand‑delivery includes a USB‑C/Lightning flash drive pre‑loaded with the MP3 file and JPEGs, plus printed transcript and photo prints. Any modern phone, tablet or computer will play the MP3 and display the JPEGs without special software."
+    },
+    {
+      "seq": 8,
+      "time": "03:14:55",
+      "sender": "Selin Arda",
+      "receiver": "Lale",
+      "kind": "assignment",
+      "content": "Review the multi-year delivery terms, minor recipient status, and posthumous execution conditions."
+    },
+    {
+      "seq": 9,
+      "time": "03:14:56",
+      "sender": "Lale",
+      "receiver": "Selin Arda",
+      "kind": "report",
+      "content": "[gemini:gemini-3.5-flash-lite]\nLEGAL REVIEW - risk level: HIGH\n- posthumous delivery -> name an executor / back-up contact in the contract\n- recipient is under 18 today -> parent/guardian consent and acknowledgement\n- personal data under KVKK/GDPR -> explicit written consent for storing photos and voice recordings\n- promise of 10 years or more -> escrow + successor-company clause\n\nVerdict: APPROVE WITH CONDITIONS, because the multi-decade duration and posthumous execution require strict parental consent, verifiable backup contacts, and continuity safeguards to protect all parties. Please note: This is an internal compliance review and does not constitute formal legal advice."
+    },
+    {
+      "seq": 10,
+      "time": "03:14:56",
+      "sender": "Selin Arda",
+      "receiver": "Kerem",
+      "kind": "assignment",
+      "content": "Calculate and verify the total cost for 18 annual scheduled letters, physical postage, and final hand-delivery."
+    },
+    {
+      "seq": 11,
+      "time": "03:14:57",
+      "sender": "Kerem",
+      "receiver": "Selin Arda",
+      "kind": "report",
+      "content": "[gemini:gemini-3.5-flash-lite]\nPRICE QUOTE (TRY)\n- Letter handling: 11,700 TRY\n- Vault storage: 15,390 TRY\n- Deliveries: 5,560 TRY\n- Media digitisation: 1,950 TRY\n- Escrow reserve: 4,190 TRY\n- TOTAL: 38,790 TRY | Upfront option: 35,687 TRY | 12 monthly payments: 3,232 TRY (monthly)\n- Escrow: 4,190 TRY held by an independent trust to secure future operations and delivery costs for decades.\nMulti-decade inflation is our main financial risk, which we mitigate by holding verified escrow reserves and index-linked operational provisions to guarantee long-term execution."
+    },
+    {
+      "seq": 12,
+      "time": "03:14:57",
+      "sender": "Selin Arda",
+      "receiver": "Nova",
+      "kind": "assignment",
+      "content": "Craft a warm, sensitive onboarding guide for Nermin to help her write these 18 milestone letters."
+    },
+    {
+      "seq": 13,
+      "time": "03:14:58",
+      "sender": "Nova",
+      "receiver": "Selin Arda",
+      "kind": "report",
+      "content": "[groq:openai/gpt-oss-120b]\nPACKAGE NAME: \"Timeless Embrace\"\n\nWELCOME CARD: \"Dear Nermin, thank you for trusting us to carry your love across the years. Each letter will be sealed with care, arriving on every birthday as a gentle reminder that a grandmother’s heart never fades. We will guard your voice and photos so Defne can feel your presence, even when you cannot be there.\"\n\nSOCIAL POST (only with written permission): \"A grandmother’s words, delivered birthday after birthday, keep love alive across time. 🌟\""
+    },
+    {
+      "seq": 14,
+      "time": "03:14:59",
+      "sender": "Selin Arda",
+      "receiver": "Customer",
+      "kind": "final",
+      "content": "DECISION: ACCEPTED WITH CONDITIONS - DF-2026-0417\n\nDear Nermin,\n\nThank you for trusting us to carry your love across the years. Each letter will be sealed with care, arriving on every birthday as a gentle reminder that a grandmother’s heart never fades. We will guard your voice and photos so Defne can feel your presence, even when you cannot be there.\n\nUnder the \"Timeless Embrace\" package, we will securely store and deliver 18 annual letters for Defne starting on her first birthday (December 10, 2027) through her 18th birthday (December 10, 2044). The final delivery will be hand-delivered in Izmir, complete with your three precious photos and the 12-minute voice recording of your lullaby.\n\nThe total price is 38,790 TRY, with an upfront payment option of 35,687 TRY, or 12 monthly payments of 3,232 TRY. An escrow reserve of 4,190 TRY is included to secure operations for decades.\n\nTo proceed, our legal and compliance conditions require naming a backup contact/executor, obtaining parent or guardian consent for minor recipient Defne, and signing explicit written consent for storing your personal photos and voice recordings under KVKK/GDPR.\n\nNext step: Our concierge Mira will reach out to gather your backup contact details, parental consent forms, and coordinate the secure collection of your letters, photos, and voice recording.\n\nSelin Arda - CEO, Dear Future Co."
+    }
+  ],
+  "result": {
+    "order_id": "DF-2026-0417",
+    "plan": {
+      "priority": "high",
+      "rationale": "This multi-decade generational order involves physical deliveries, digital media storage, complex minor logistics, and mandatory legal and financial reviews.",
+      "steps": [
+        {
+          "agent": "archivist",
+          "instruction": "Verify the logistics and physical scheduling for 18 annual letters and the final hand-delivery in Izmir."
+        },
+        {
+          "agent": "vault",
+          "instruction": "Prepare secure storage specifications for the 12-minute voice recording and 3 photos attached to the final delivery."
+        },
+        {
+          "agent": "counsel",
+          "instruction": "Review the multi-year delivery terms, minor recipient status, and posthumous execution conditions."
+        },
+        {
+          "agent": "cfo",
+          "instruction": "Calculate and verify the total cost for 18 annual scheduled letters, physical postage, and final hand-delivery."
+        },
+        {
+          "agent": "storyteller",
+          "instruction": "Craft a warm, sensitive onboarding guide for Nermin to help her write these 18 milestone letters."
+        }
+      ]
+    },
+    "replies": [
+      {
+        "agent": "Mira",
+        "role": "Customer Success Manager (Letter Concierge)",
+        "department": "Sales, Marketing & Customer Relations",
+        "model": "groq:openai/gpt-oss-120b",
+        "live": true,
+        "text": "CUSTOMER BRIEF  \n- **Who:** Nermin Aksoy, 78, residing in Izmir.  \n- **For:** Defne Aksoy, newborn granddaughter (born 2026‑12‑10), will receive letters through age 18.  \n- **What:** 18 handwritten letters; one mailed on each birthday starting at age 1. Letter 18 includes a 12‑minute voice recording and three photos, to be hand‑delivered by a person. Total media items: 1 voice recording, 3 photos.  \n- **Emotional need:** Nermin wants to stay present in Defne’s life after she is gone, preserving her voice and memories for each milestone.  \n- **Open questions:**  \n  1. Exact address and any constraints for the final hand‑delivery (location, date, authorized recipient).  \n  2. Preferred format and upload method for the voice recording and photos, and any consent requirements.  \n  3. Any legal or medical documentation needed to authorize continued deliveries if Nermin passes before completion.",
+        "facts": {
+          "letters": 18,
+          "media_items": 4,
+          "customer_age": 78
+        },
+        "latency_s": 1.65,
+        "note": ""
+      },
+      {
+        "agent": "Selin Arda",
+        "role": "Chief Executive Officer",
+        "department": "Top Management & Strategy",
+        "model": "gemini:gemini-3.5-flash-lite",
+        "live": true,
+        "text": "{\"priority\": \"high\", \"rationale\": \"This multi-decade generational order involves physical deliveries, digital media storage, complex minor logistics, and mandatory legal and financial reviews.\", \"steps\": [{\"agent\": \"counsel\", \"instruction\": \"Review the multi-year delivery terms, minor recipient status, and posthumous execution conditions.\"}, {\"agent\": \"cfo\", \"instruction\": \"Calculate and verify the total cost for 18 annual scheduled letters, physical postage, and final hand-delivery.\"}, {\"agent\": \"archivist\", \"instruction\": \"Verify the logistics and physical scheduling for 18 annual letters and the final hand-delivery in Izmir.\"}, {\"agent\": \"vault\", \"instruction\": \"Prepare secure storage specifications for the 12-minute voice recording and 3 photos attached to the final delivery.\"}, {\"agent\": \"storyteller\", \"instruction\": \"Craft a warm, sensitive onboarding guide for Nermin to help her write these 18 milestone letters.\"}]}",
+        "facts": {},
+        "latency_s": 1.23,
+        "note": ""
+      },
+      {
+        "agent": "Orhan",
+        "role": "Warehouse & Delivery Manager (Head Archivist)",
+        "department": "Operations, Production & Logistics",
+        "model": "groq:openai/gpt-oss-120b",
+        "live": true,
+        "text": "**DELIVERY & STORAGE PLAN**\n\n- **Deliveries:** 18 letters total. First delivery = 2027‑12‑10 (Defne age 1). Last delivery = 2044‑12‑10 (age 18). 17 letters via post; #18 hand‑delivered in Izmir with voice recording (12 min) and 3 photos.  \n- **Storage:** All letters, recording, and photos sealed in archival‑grade, acid‑free envelopes; stored at primary vault – Istanbul Tuzla (climate‑controlled 18‑22 °C, 40‑50 % RH). Duplicate set kept in Ankara backup vault under identical conditions.  \n- **Address & Contact Checks:** Verify current residential address of Defne (Izmir) and a secondary contact (parent/guardian). Obtain written consent authorizing the hand‑delivery agent to hand over the final package to Defne or her legal guardian on 2044‑12‑10. Confirm any security restrictions for the hand‑delivery location.  \n- **Operational Risks & Mitigations:**  \n  1. **Address change / non‑existence:** Quarterly address verification; if undeliverable, trigger backup vault release and notify the designated secondary contact.  \n  2. **Vault incident (fire, flood):** Dual‑vault storage ensures redundancy; monthly integrity audit and off‑site digital inventory log.  \n\nAll dates and counts follow VERIFIED FACTS; no alterations made.",
+        "facts": {
+          "count": 18,
+          "first": "2027-12-10",
+          "last": "2044-12-10",
+          "delivery_modes": [
+            "hand_delivery",
+            "post"
+          ],
+          "vaults": [
+            "Istanbul Tuzla vault (primary)",
+            "Ankara backup vault"
+          ],
+          "dates": [
+            "#1 2027-12-10 (age 1)",
+            "#2 2028-12-10 (age 2)",
+            "#3 2029-12-10 (age 3)",
+            "#4 2030-12-10 (age 4)",
+            "#5 2031-12-10 (age 5)",
+            "#6 2032-12-10 (age 6)",
+            "#7 2033-12-10 (age 7)",
+            "#8 2034-12-10 (age 8)",
+            "#9 2035-12-10 (age 9)",
+            "#10 2036-12-10 (age 10)",
+            "#11 2037-12-10 (age 11)",
+            "#12 2038-12-10 (age 12)",
+            "#13 2039-12-10 (age 13)",
+            "#14 2040-12-10 (age 14)",
+            "#15 2041-12-10 (age 15)",
+            "#16 2042-12-10 (age 16)",
+            "#17 2043-12-10 (age 17)",
+            "#18 2044-12-10 (age 18)"
+          ]
+        },
+        "latency_s": 1.23,
+        "note": ""
+      },
+      {
+        "agent": "Deniz",
+        "role": "Database Administrator (Digital Vault)",
+        "department": "IT, Data & Product",
+        "model": "groq:openai/gpt-oss-120b",
+        "live": true,
+        "text": "**DIGITAL PRESERVATION PLAN**\n\n- **Voice recording (12 min)** – Preserve as loss‑less FLAC master (future‑proof audio) plus an MP3 copy for everyday playback and a printed transcript for readability.  \n- **Photo #1‑#3** – Preserve each as 600 dpi TIFF master (archival image) plus a JPEG copy for quick viewing on any device.  \n\n**Copies & Security** – Three copies: 1) primary vault (Istanbul), 2) secondary vault (Ankara), 3) encrypted cloud (AES‑256).  \n\n**Integrity** – SHA‑256 checksum generated at ingest and verified annually; any mismatch triggers immediate restoration from another copy.  \n\n**Format migrations** – Planned at years 6, 12, 18 (three migrations) to current loss‑less/audio‑image standards, keeping both master and access copies updated.  \n\n**Recipient access (2044‑12‑10)** – Hand‑delivery includes a USB‑C/Lightning flash drive pre‑loaded with the MP3 file and JPEGs, plus printed transcript and photo prints. Any modern phone, tablet or computer will play the MP3 and display the JPEGs without special software.",
+        "facts": {
+          "media": [
+            {
+              "type": "voice_recording",
+              "count": 1,
+              "preservation_format": "FLAC master + MP3 copy + written transcript"
+            },
+            {
+              "type": "photo",
+              "count": 3,
+              "preservation_format": "600 dpi TIFF master + JPEG copy"
+            }
+          ],
+          "span_years": 18,
+          "format_migrations": 3,
+          "copies": "3 (2 physical vaults + 1 encrypted cloud, AES-256)",
+          "integrity": "SHA-256 checksum verified every year"
+        },
+        "latency_s": 1.33,
+        "note": ""
+      },
+      {
+        "agent": "Lale",
+        "role": "Compliance & Legal Counsel",
+        "department": "Finance, Law & HR",
+        "model": "gemini:gemini-3.5-flash-lite",
+        "live": true,
+        "text": "LEGAL REVIEW - risk level: HIGH\n- posthumous delivery -> name an executor / back-up contact in the contract\n- recipient is under 18 today -> parent/guardian consent and acknowledgement\n- personal data under KVKK/GDPR -> explicit written consent for storing photos and voice recordings\n- promise of 10 years or more -> escrow + successor-company clause\n\nVerdict: APPROVE WITH CONDITIONS, because the multi-decade duration and posthumous execution require strict parental consent, verifiable backup contacts, and continuity safeguards to protect all parties. Please note: This is an internal compliance review and does not constitute formal legal advice.",
+        "facts": {
+          "risk_level": "high",
+          "flags": [
+            {
+              "risk": "posthumous delivery",
+              "action": "name an executor / back-up contact in the contract"
+            },
+            {
+              "risk": "recipient is under 18 today",
+              "action": "parent/guardian consent and acknowledgement"
+            },
+            {
+              "risk": "personal data (photos and voice recordings) under KVKK/GDPR",
+              "action": "explicit written consent for storing photos and voice recordings"
+            },
+            {
+              "risk": "promise of 10 years or more",
+              "action": "escrow + successor-company clause"
+            }
+          ]
+        },
+        "latency_s": 1.13,
+        "note": ""
+      },
+      {
+        "agent": "Kerem",
+        "role": "Chief Financial Officer",
+        "department": "Finance, Law & HR",
+        "model": "gemini:gemini-3.5-flash-lite",
+        "live": true,
+        "text": "PRICE QUOTE (TRY)\n- Letter handling: 11,700 TRY\n- Vault storage: 15,390 TRY\n- Deliveries: 5,560 TRY\n- Media digitisation: 1,950 TRY\n- Escrow reserve: 4,190 TRY\n- TOTAL: 38,790 TRY | Upfront option: 35,687 TRY | 12 monthly payments: 3,232 TRY (monthly)\n- Escrow: 4,190 TRY held by an independent trust to secure future operations and delivery costs for decades.\nMulti-decade inflation is our main financial risk, which we mitigate by holding verified escrow reserves and index-linked operational provisions to guarantee long-term execution.",
+        "facts": {
+          "lines_try": {
+            "letter_handling": 11700,
+            "vault_storage": 15390,
+            "deliveries": 5560,
+            "media_digitisation": 1950,
+            "escrow_reserve": 4190
+          },
+          "total_try": 38790,
+          "upfront_try": 35687,
+          "monthly_12_try": 3232,
+          "escrow_try": 4190
+        },
+        "latency_s": 0.89,
+        "note": ""
+      },
+      {
+        "agent": "Nova",
+        "role": "Content Strategist (Brand Storyteller)",
+        "department": "Sales, Marketing & Customer Relations",
+        "model": "groq:openai/gpt-oss-120b",
+        "live": true,
+        "text": "PACKAGE NAME: \"Timeless Embrace\"\n\nWELCOME CARD: \"Dear Nermin, thank you for trusting us to carry your love across the years. Each letter will be sealed with care, arriving on every birthday as a gentle reminder that a grandmother’s heart never fades. We will guard your voice and photos so Defne can feel your presence, even when you cannot be there.\"\n\nSOCIAL POST (only with written permission): \"A grandmother’s words, delivered birthday after birthday, keep love alive across time. 🌟\"",
+        "facts": {
+          "final_delivery_year": "2044"
+        },
+        "latency_s": 1.26,
+        "note": ""
+      }
+    ],
+    "final": {
+      "agent": "Selin Arda",
+      "role": "Chief Executive Officer",
+      "department": "Top Management & Strategy",
+      "model": "gemini:gemini-3.5-flash-lite",
+      "live": true,
+      "text": "DECISION: ACCEPTED WITH CONDITIONS - DF-2026-0417\n\nDear Nermin,\n\nThank you for trusting us to carry your love across the years. Each letter will be sealed with care, arriving on every birthday as a gentle reminder that a grandmother’s heart never fades. We will guard your voice and photos so Defne can feel your presence, even when you cannot be there.\n\nUnder the \"Timeless Embrace\" package, we will securely store and deliver 18 annual letters for Defne starting on her first birthday (December 10, 2027) through her 18th birthday (December 10, 2044). The final delivery will be hand-delivered in Izmir, complete with your three precious photos and the 12-minute voice recording of your lullaby.\n\nThe total price is 38,790 TRY, with an upfront payment option of 35,687 TRY, or 12 monthly payments of 3,232 TRY. An escrow reserve of 4,190 TRY is included to secure operations for decades.\n\nTo proceed, our legal and compliance conditions require naming a backup contact/executor, obtaining parent or guardian consent for minor recipient Defne, and signing explicit written consent for storing your personal photos and voice recordings under KVKK/GDPR.\n\nNext step: Our concierge Mira will reach out to gather your backup contact details, parental consent forms, and coordinate the secure collection of your letters, photos, and voice recording.\n\nSelin Arda - CEO, Dear Future Co.",
+      "facts": {
+        "schedule": {
+          "count": 18,
+          "first": "2027-12-10",
+          "last": "2044-12-10"
+        },
+        "legal_flags": [
+          {
+            "risk": "posthumous delivery",
+            "action": "name an executor / back-up contact in the contract"
+          },
+          {
+            "risk": "recipient is under 18 today",
+            "action": "parent/guardian consent and acknowledgement"
+          },
+          {
+            "risk": "personal data (photos and voice recordings) under KVKK/GDPR",
+            "action": "explicit written consent for storing photos and voice recordings"
+          },
+          {
+            "risk": "promise of 10 years or more",
+            "action": "escrow + successor-company clause"
+          }
+        ],
+        "risk_level": "high",
+        "quote": {
+          "total_try": 38790,
+          "upfront_try": 35687,
+          "escrow_try": 4190,
+          "monthly_12_try": 3232
+        },
+        "package_name": "Timeless Embrace"
+      },
+      "latency_s": 1.4,
+      "note": ""
+    }
+  }
+}

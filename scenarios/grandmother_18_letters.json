@@ -1,0 +1,20 @@
+{
+  "title": "A grandmother wants to be present at all 18 birthdays of her newborn granddaughter",
+  "order_id": "DF-2026-0417",
+  "received": "2026-12-18",
+  "customer": {"name": "Nermin Aksoy", "age": 78, "city": "Izmir"},
+  "recipient": {"name": "Defne Aksoy", "relationship": "granddaughter", "birth_date": "2026-12-10", "minor": true},
+  "package": {
+    "letters": 18,
+    "schedule": "every_birthday",
+    "first_delivery_age": 1,
+    "delivery_mode": "post",
+    "final_letter_mode": "hand_delivery"
+  },
+  "media": [
+    {"type": "voice_recording", "count": 1, "minutes": 12, "attached_to_letter": 18},
+    {"type": "photo", "count": 3, "attached_to_letter": 18}
+  ],
+  "emotional_need": "to still be part of her granddaughter's life even if she is no longer here",
+  "message": "My granddaughter Defne was born last week. I am 78 and my doctor says my heart is tired. I want to write her one letter for every birthday until she is 18. The last one should be handed to her by a real person, together with a recording of me singing the lullaby I sang to her father, and three old photos. Please make sure she gets them, even if I am no longer here."
+}
